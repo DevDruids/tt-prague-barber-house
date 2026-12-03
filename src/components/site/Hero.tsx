@@ -22,7 +22,8 @@ export function Hero() {
         <h1 className="display mt-6 max-w-5xl text-[clamp(2.1rem,6.4vw,5.75rem)]">
           <span className="block text-[0.62em] leading-[1.25]">Styl, který</span>
           <span className="block">
-            <span className="pr-[0.12em] italic text-primary">mluví</span> za vás.
+            <span className="pr-[0.12em] italic text-primary">mluví</span>{" "}
+            <span className="text-[0.62em]">za vás.</span>
           </span>
         </h1>
         <p className="mt-7 max-w-md text-base leading-relaxed text-foreground/85 sm:text-lg">
