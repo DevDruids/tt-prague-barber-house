@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Business details, nav links and services live only in `src/lib/site.ts`; sections import from it. Why: one place to edit contact data and prices.
+- A service with `priceCzk: null` renders "Cena na dotaz" via `formatPrice`. Why: prices must never be invented.
+- Page sections are components in `src/components/site/`, composed in `src/routes/index.tsx` as a single page with hash anchors. Why: the site is a one-page landing.
+- Photos are Lovable asset pointers in `src/assets/*.asset.json`. Why: keeps binaries out of the repo.
+- Scroll animations use the `Reveal` component with the `reveal` / `image-reveal` utilities in `src/styles.css`. Why: one lightweight, reduced-motion-safe mechanism.
