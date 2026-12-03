@@ -19,10 +19,11 @@ export function Hero() {
 
       <div className="mx-auto w-full max-w-[1440px] px-5 pt-32 pb-10 sm:px-8 lg:px-14 lg:pb-14">
         <p className="eyebrow">Barbershop · Praha</p>
-        <h1 className="display mt-6 max-w-5xl text-[clamp(2.45rem,9.4vw,8.5rem)]">
-          Styl, který
-          <br />
-          <span className="pr-[0.12em] italic text-primary">mluví</span> za vás.
+        <h1 className="display mt-6 max-w-5xl text-[clamp(2.1rem,6.4vw,5.75rem)]">
+          <span className="block text-[0.62em] leading-[1.25]">Styl, který</span>
+          <span className="block">
+            <span className="pr-[0.12em] italic text-primary">mluví</span> za vás.
+          </span>
         </h1>
         <p className="mt-7 max-w-md text-base leading-relaxed text-foreground/85 sm:text-lg">
           Poctivé řemeslo, precizní střih a osobní přístup. Objevte T&amp;T Barber Shop.
